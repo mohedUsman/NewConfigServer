@@ -3,14 +3,26 @@ spring:
     name: "configserver"
   # The native profile is commonly used in Spring Cloud Config Server to indicate that configuration files should be read from the local filesystem rather than a remote Git repository
   profiles:
-    active: native
+    #active: native
+    #git us used to fetch the configuration files from a git repository
+    active: git
   cloud:
     config:
       server:
-        native:
-          search-locations: "classpath:/config"
+        #native:
+          #search-locations: "classpath:/config"
           # This is used to specify the location of the configuration files
           # The classpath:/config/ will look for files in the src/main/resources/config directory
-
+        #if you want to fetch the configuration files from a git repository
+        git:
+          uri: "https://github.com/mohedUsman/configserver.git"
+         #we have multiple branches in the git repository, so we need to specify the default branch
+          default-label: main
+         #my configserver only waite for 5 seconds to fetch the configuration files from the git repository
+          timeout: 5
+            #if you want to clone the repository on every start of the config server
+          clone-on-start: true
+            #if you want to force pull the latest changes from the git repository
+          force-pull: true
 server:
   port: 8071
