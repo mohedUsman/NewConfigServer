@@ -15,7 +15,7 @@ spring:
           # The classpath:/config/ will look for files in the src/main/resources/config directory
         #if you want to fetch the configuration files from a git repository
         git:
-          uri: "https://github.com/mohedUsman/configserver.git"
+          uri: "https://github.com/mohedUsman/NewConfigServer.git"
          #we have multiple branches in the git repository, so we need to specify the default branch
           default-label: main
          #my configserver only waite for 5 seconds to fetch the configuration files from the git repository
