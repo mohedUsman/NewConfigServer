@@ -7,7 +7,7 @@ spring:
     config:
       server:
         git:
-          uri: "https://github.com/mohedUsman/NewConfigServer.git"
+          uri: "https://github.com/mohedUsman/config-configserver.git"
           default-label: main
           timeout: 5000
           clone-on-start: true
