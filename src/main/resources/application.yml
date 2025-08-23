@@ -13,6 +13,21 @@ spring:
           clone-on-start: true
           force-pull: true
 
+  # The spring-cloud-starter-bus-amqp dependency enables Spring Cloud Config Server
+  # to broadcast configuration changes across multiple instances using
+  # a message broker (like RabbitMQ). This allows all microservices to refresh their configuration automatically when changes are made,
+  rabbitmq:
+    host: "localhost"
+    port: 5672
+    username: "guest"
+    password: "guest"
+
+  #to expose management endpoints for the config server
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
 #by adding this property the config server will encrypt and decrypt the properties
 #with this api "http://localhost:8071/encrypt" I can encrypt the properties by passing the plain text
 encrypt:
