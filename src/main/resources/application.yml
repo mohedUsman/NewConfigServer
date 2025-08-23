@@ -12,5 +12,10 @@ spring:
           timeout: 5000
           clone-on-start: true
           force-pull: true
+
+#by adding this property the config server will encrypt and decrypt the properties
+#with this api "http://localhost:8071/encrypt" I can encrypt the properties by passing the plain text
+encrypt:
+  key: "DS23H6T23DH5688DXRAL645HVNDA94"
 server:
   port: 8071
