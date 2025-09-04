@@ -23,6 +23,8 @@ spring:
     password: "guest"
 
   #to expose management endpoints for the config server
+  #invoke the /actuator/refresh endpoint to refresh the config server
+  #this will notify all the microservices to refresh their configuration,
 management:
   endpoints:
     web:

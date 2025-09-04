@@ -40,6 +40,16 @@
 			<artifactId>spring-cloud-config-server</artifactId>
 		</dependency>
 
+<!--       The spring-cloud-config-monitor dependency lets your config server automatically
+detect changes in your configuration files using webhooks (like GitHub webhooks).
+When a webhook notifies the server about a change, it triggers an update so your
+microservices get the latest configuration without manual refresh-->
+		<dependency>
+			<groupId>org.springframework.cloud</groupId>
+			<artifactId>spring-cloud-config-monitor</artifactId>
+			<version>4.3.0</version>
+		</dependency>
+
 <!--	The spring-cloud-starter-bus-amqp dependency
       enables Spring Cloud Config Server to broadcast configuration
       changes across multiple instances using a message broker (like RabbitMQ).	-->
